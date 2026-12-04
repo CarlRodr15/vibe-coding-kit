@@ -1,0 +1,11 @@
+# Secretos y entorno
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+*.log

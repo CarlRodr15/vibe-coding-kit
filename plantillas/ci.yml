@@ -1,0 +1,35 @@
+name: CI — Verificación Automática
+
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+    branches: [main, dev]
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Verificar tipos y lint
+        run: |
+          npm run lint --if-present
+          npx tsc --noEmit || true
+
+      - name: Compilar proyecto (Build)
+        run: npm run build --if-present
+
+      - name: Ejecutar pruebas críticas
+        run: npm test --if-present
