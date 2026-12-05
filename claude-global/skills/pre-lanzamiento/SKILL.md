@@ -29,3 +29,10 @@ Actúa como líder técnico de lanzamientos (*Release Manager*). Antes de audita
 ## Formato de salida obligatorio
 
 Presenta una lista con estado `[LISTO]`, `[FALTA]` o `[NO APLICA]` y enumera en orden exacto las acciones pendientes antes de publicar.
+
+## Verificaciones Legales, Correo, Hosting y Tiendas Móviles (v1.1)
+- **Cumplimiento legal (Ley 1581 de 2012):** Política de Privacidad y Términos visibles, **casilla de aceptación sin pre-marcar** con log auditable (`user_id`, fecha, versión), consentimiento separado para marketing/baja, retención/eliminación de datos y licencias verificadas (fuentes, imágenes, open-source).
+- **Cookies y rastreadores:** Bloqueo real de scripts de analítica/marketing hasta que el usuario otorgue consentimiento expreso.
+- **Web, correo y anti-spam:** Registros DNS **SPF, DKIM y DMARC** configurados si el dominio envía correos; protección anti-spam en formularios públicos (Cloudflare Turnstile o *honeypot*); HTTPS forzado, enlaces rotos revisados, `robots.txt`/`sitemap.xml`/meta etiquetas/JSON-LD verificados (confirmar sin `noindex` accidental y probar `site:tudominio.com`) y canal visible de soporte/contacto.
+- **Límites de hosting:** Confirmar que proyectos comerciales o institucionales **no** estén en Vercel Hobby (prohíbe uso comercial) ni con backend productivo en Render Free (hiberna tras 15 min).
+- **Si incluye App Móvil (App Store / Google Play):** Flujo in-app para eliminar cuenta y datos, credenciales demo activas para revisores, permisos justificados antes de solicitarlos, pruebas en dispositivo real sin crashes/teclado tapando inputs y enlace público a la Política de Privacidad.

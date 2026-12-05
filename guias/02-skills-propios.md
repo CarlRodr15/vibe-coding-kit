@@ -194,3 +194,9 @@ Presenta una lista con estado `[LISTO]`, `[FALTA]` o `[NO APLICA]` y enumera en 
 - [ ] Existen las 4 subcarpetas dentro de `$HOME\.claude\skills\`.
 - [ ] Cada subcarpeta contiene su archivo `SKILL.md` en UTF-8 con el bloque `---` (YAML frontmatter) al inicio.
 - [ ] Todos incluyen `disable-model-invocation: true` para proteger tu cupo de tokens del plan Pro.
+
+## Cobertura Ampliada de los 4 Skills (v1.1)
+- `/auditoria-seguridad`: suma revocación de sesiones al cambiar clave, expiración de tokens, límite por IP, anti-enumeración, limpieza EXIF, buckets privados con Presigned URLs, filtro `deleted_at IS NULL`, bloqueo de `CORS: *` y aislamiento de contexto IA.
+- `/auditoria-ui`: suma lista anti-cliché de estética IA genérica, mínimo táctil `44x44px`, prevención FOUT/CLS, `prefers-reduced-motion` y prohibición de *preloaders* artificiales.
+- `/auditoria-rendimiento`: valida subidas directas con Presigned URLs (sin pasar archivos grandes por el backend/Vercel).
+- `/pre-lanzamiento`: suma SPF/DKIM/DMARC, anti-spam (Turnstile/*honeypot*), bloqueo real de cookies antes del consentimiento, Ley 1581 (casilla sin pre-marcar + log + licencias), límites de hosting y checklist App Store / Google Play.

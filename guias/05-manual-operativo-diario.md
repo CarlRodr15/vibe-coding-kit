@@ -63,3 +63,8 @@ Si Claude falla **2 veces seguidas** intentando corregir el mismo error:
    ```
 3. **Aísla el problema:** Lee tú mismo el error real, reproduce el fallo en un caso mínimo y apunta el archivo exacto.
 4. **Sesión fresca:** Ejecuta `/clear`, cambia a **Opus** (`/model`) si el bug es complejo y dale únicamente: el archivo implicado (`@archivo`), el error exacto y qué comportamiento esperas.
+
+## Optimización Avanzada de Cuota Claude Pro y Agent Steering (v1.1)
+- **Estrategia oficial `/advisor opus`:** Ejecuta `/advisor opus` al iniciar sesiones complejas para que **Sonnet** ejecute la programación diaria, **Opus** actúe únicamente como asesor en arquitectura, desbloqueo de bugs complejos o revisión final, y **Haiku** atienda subagentes livianos de búsqueda/lectura.
+- **Agent Steering (*Always Steer Forward*):** Usa la sección `Decisiones Pendientes y Notas de Dirección` de `PLAN.md` para dejar decisiones asincrónicas sin interrumpir cortes verticales a mitad de camino.
+- **Ahorro de tokens visuales:** Antes de adjuntar una captura de pantalla de error o UI, **recorta únicamente la zona afectada y comprímela** en vez de subir capturas de pantalla completa en alta resolución. Evita lanzar bucles de múltiples subagentes tomando capturas en paralelo en el Plan Pro.

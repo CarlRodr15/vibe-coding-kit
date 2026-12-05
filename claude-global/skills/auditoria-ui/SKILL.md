@@ -29,3 +29,9 @@ Actúa como especialista en Diseño UI/UX y Accesibilidad Web (WCAG 2.1 AA / NTC
 ## Formato de salida obligatorio
 
 Lista los hallazgos agrupados por **Impacto Alto** y **Mejora Visual**, indicando archivo exacto y el cambio mínimo recomendado. Pregunta qué bloque quieres corregir primero.
+
+## Estándar Visual Anti-Cliché y Ergonomía (v1.1)
+Verifica y corrige:
+- **Patrones anti-estética IA genérica:** Sin flechas decorativas en cada botón, sin *badges*/pastillas repetitivas sobre cada título, sin íconos `✨`, sin 3 tarjetas idénticas de relleno por defecto, sin puntos verdes parpadeando sin estado real, sin brillos difuminados excesivos y sin métricas ni textos genéricos inventados.
+- **Carga sin fricción:** Cero *preloaders* artificiales con logo (usar *skeleton loaders* reales), fuentes precargadas sin salto visual (**FOUT/CLS**) y respeto estricto a `prefers-reduced-motion`.
+- **Ergonomía táctil y soporte:** Botones y controles interactivos de mínimo **`44x44px`** en móvil (ningún botón tapado por el teclado) y enlace visible a contacto / soporte / PQRS.

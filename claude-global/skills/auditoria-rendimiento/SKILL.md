@@ -26,3 +26,7 @@ Actúa como ingeniero de rendimiento y escalabilidad. Analiza el backend, el esq
 ## Formato de salida obligatorio
 
 Entrega una tabla ordenada por impacto en escalabilidad (`Archivo`, `Problema`, `Efecto con 1.000+ usuarios`, `Corrección concreta`). Espera aprobación antes de aplicar cambios.
+
+## Subida de Archivos Escalable (v1.1)
+- Verifica que imágenes, videos y documentos PDF/Word de usuarios **NO pasen por el servidor de aplicación ni por funciones serverless** (límite de 4.5 MB en Vercel / riesgo de error `413` y saturación de RAM).
+- Exige el patrón **Presigned URLs + almacenamiento directo (Cloudflare R2 / S3)** con CORS restringido y guardado únicamente de la clave/ruta en base de datos.

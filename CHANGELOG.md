@@ -2,6 +2,15 @@
 
 Todos los cambios relevantes de este repositorio se documentan siguiendo [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y [Versionado Semántico](https://semver.org/lang/es/).
 
+## [1.1.0] - 2026-12-04
+
+### Agregado
+- **Regla de Cambios Quirúrgicos y sesiones seguras (`claude-global/CLAUDE.md`):** Restringe ediciones estrictamente a la tarea solicitada, protege tests existentes y prohíbe roles/permisos en `localStorage` o autenticación casera.
+- **AppSec avanzado (`/auditoria-seguridad`):** Revocación de sesiones al cambiar contraseña, expiración explícita, límite por IP en login, anti-enumeración, limpieza de metadatos EXIF/GPS, buckets privados con Presigned URLs, filtro `deleted_at IS NULL`, bloqueo de `CORS: *` y aislamiento de contexto IA.
+- **UX/UI anti-cliché (`/auditoria-ui`) y escalabilidad (`/auditoria-rendimiento`):** Reglas contra estética genérica de IA, objetivo táctil mínimo `44x44px`, prevención FOUT/CLS, no *preloaders* artificiales y validación de subidas directas vía Presigned URLs (R2/S3).
+- **Pre-lanzamiento integral (`/pre-lanzamiento` + `guias/06`):** DNS de correo (**SPF, DKIM, DMARC**), anti-spam (Turnstile/*honeypot*), bloqueo real de cookies previo al consentimiento, cumplimiento Ley 1581 (casilla sin pre-marcar + log + licencias), límites de hosting comercial y checklist App Store / Google Play.
+- **Operación y ahorro de tokens (`plantillas/PLAN.md` + `guias/05`):** Estrategia oficial `/advisor opus` (Sonnet + Opus asesor + Haiku), tabla de *Agent Steering* (*Always Steer Forward*) y recorte/compresión de *screenshots*.
+
 ## [1.0.0] - 2026-12-04
 
 ### Agregado
