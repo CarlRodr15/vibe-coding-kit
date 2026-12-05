@@ -110,3 +110,7 @@ Get-Content "$HOME\.claude\settings.json" -Raw | ConvertFrom-Json | Out-Null; Wr
 - [ ] Carpeta `$HOME\.claude\skills\` creada.
 - [ ] Archivo `$HOME\.claude\CLAUDE.md` guardado en UTF-8. - [ ] Archivo `$HOME\.claude\settings.json` guardado y validado sin errores JSON.
 - [ ] Documentos `00-setup-entorno-local.md` y `01-claude-global-y-seguridad.md` guardados en `$HOME\vibe-coding-kit\`.
+
+## Regla de Cambios Quirúrgicos y Protección de Sesiones (v1.1)
+- **`claude-global/CLAUDE.md`** incorpora la regla de **Cambios Quirúrgicos** (Andrej Karpathy): el agente solo edita las líneas requeridas por la tarea, no refactoriza código sano adyacente, no debilita ni borra tests y reporta hallazgos externos sin tocarlos.
+- Prohíbe explícitamente almacenar roles o permisos en `localStorage`/`sessionStorage` y construir sistemas de autenticación caseros.

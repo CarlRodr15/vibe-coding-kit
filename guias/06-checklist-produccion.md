@@ -63,3 +63,10 @@ Revisión obligatoria antes de publicar cualquier página web, aplicación o sof
 2. Corregir hallazgos y verificar que GitHub Actions pase en verde.
 3. Correr `/pre-lanzamiento`.
 4. Hacer merge a `main`, desplegar y ejecutar las pruebas manuales de esta lista en el dominio final.
+
+## Checklist Reforzado de Cumplimiento, Correo, Hosting y Móvil (v1.1)
+- [ ] **Legal (Ley 1581):** Casilla de aceptación sin pre-marcar + log auditable, política visible, retención/borrado de datos y licencias de fuentes/imágenes/open-source verificadas.
+- [ ] **Cookies y SEO:** Analítica/trackers bloqueados hasta consentimiento; HTTPS forzado, enlaces rotos revisados, `robots.txt`, `sitemap.xml`, JSON-LD y prueba `site:tudominio.com` sin `noindex` accidental.
+- [ ] **Correo y anti-spam:** Registros **SPF, DKIM y DMARC** activos; formularios públicos protegidos con Turnstile o *honeypot*; canal visible de contacto/soporte.
+- [ ] **Hosting comercial:** Confirmar cumplimiento de términos (no Vercel Hobby en proyectos comerciales; no Render Free para APIs productivas activas).
+- [ ] **App Móvil (si aplica):** Borrado de cuenta in-app, usuario demo para revisores, permisos justificados y prueba en dispositivo real sin solapamiento de teclado.

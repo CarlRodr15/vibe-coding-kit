@@ -7,7 +7,7 @@
 Entorno completo de ingeniería asistida por IA con reglas globales compactas, **escudo de permisos (`settings.json`)**, **4 skills de auditoría bajo demanda**, plantillas listas para producción y disciplina de consumo de tokens para **Claude Pro**.
 
 [![CI Validación](https://github.com/CarlRodr15/vibe-coding-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CarlRodr15/vibe-coding-kit/actions/workflows/ci.yml)
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-1.0.0-0F172A?style=flat-square)](https://github.com/CarlRodr15/vibe-coding-kit/releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-1.1.0-0F172A?style=flat-square)](https://github.com/CarlRodr15/vibe-coding-kit/releases)
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-0F766E?style=flat-square)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-Pro_Optimized-D97706?style=flat-square)](claude-global)
 [![Seguridad](https://img.shields.io/badge/AppSec-OWASP_%7C_RBAC_%7C_RLS_%7C_Ley_1581-1D4ED8?style=flat-square)](claude-global/skills/auditoria-seguridad/SKILL.md)

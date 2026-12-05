@@ -44,3 +44,11 @@ Entrega primero una tabla resumen:
 | :--- | :--- | :--- | :--- |
 
 Clasifica en **CRÍTICO**, **ALTO**, **MEDIO** o **BAJO**. Al final pregunta si deseas que corrija primero los hallazgos CRÍTICOS y ALTOS uno por uno.
+
+## Controles AppSec Avanzados (v1.1)
+Verifica adicionalmente estos vectores críticos:
+- **Almacenamiento cliente:** Cero roles, permisos o banderas de acceso confiando en `localStorage`/`sessionStorage`.
+- **Sesiones y contraseñas:** Expiración explícita de sesiones/tokens, **revocación de sesiones activas al cambiar contraseña**, límite de intentos por IP en login/recuperación y mensajes genéricos **anti-enumeración** (no confirmar si un correo existe).
+- **Archivos y almacenamiento:** Buckets privados sin acceso público directo, subida mediante **Presigned URLs** (expiración corta) validando MIME/tamaño en servidor, y eliminación de **metadatos EXIF/GPS** en imágenes subidas por usuarios.
+- **Base de datos y API:** Filtro obligatorio `deleted_at IS NULL` en entidades con *soft-delete* (incluyendo políticas RLS), prohibido `Access-Control-Allow-Origin: *` en APIs con credenciales, y cero *stack traces* o errores internos expuestos al cliente.
+- **Funciones con IA (si aplica):** Aislamiento estricto de contexto por `user_id`/`tenant_id` y defensa contra *Prompt Injection*.

@@ -33,3 +33,8 @@
 - **Pruebas útiles:** Prioriza pruebas de integración en rutas críticas (auth, permisos, escrituras en BD) sobre cobertura artificial del 100%.
 - **Datos sintéticos:** En desarrollo y seeds usa exclusivamente datos ficticios; nunca pidas ni manipules datos personales reales.
 - **Comandos protegidos:** Nunca ejecutes migraciones destructivas, `git push --force`, `git reset --hard` ni borrado masivo de archivos sin confirmación explícita.
+
+## Cambios Quirúrgicos y Reglas Críticas (v1.1)
+- **Cambios Quirúrgicos (estricto):** Toca únicamente los archivos y líneas estrictamente necesarios para la tarea actual. No "mejores", formatees ni refactorices código adyacente que ya funciona, y nunca cambies gestores de paquetes ni renombres tablas sin permiso.
+- **Integridad de pruebas:** Prohibido borrar, comentar o debilitar tests para hacerlos pasar. Si encuentras un bug o código muerto ajeno a la tarea actual, **repórtalo al usuario sin modificarlo**.
+- **Autorización y sesiones:** Nunca almacenes roles, permisos ni decisiones de autorización en `localStorage` o `sessionStorage`; toda validación ocurre en servidor con sesión/cookie `HttpOnly`. Prohibido programar autenticación casera (usa proveedores probados).
